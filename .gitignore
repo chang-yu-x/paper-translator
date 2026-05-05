@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model cache (large files)
+.model_cache/
+
+# Test files
+test_*.pdf
+实际文献.txt
+
+# IDE / editor
+.claude/
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env
